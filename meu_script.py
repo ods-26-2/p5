@@ -9,7 +9,7 @@ from datetime import datetime
 # ==========================================
 FORMAT = pyaudio.paInt16  # Resolução de 16 bits
 CHANNELS = 1              # Mono
-RATE = 44100              # Taxa de amostragem (44.1 kHz)
+RATE = 48000              # Taxa de amostragem (44.1 kHz)
 CHUNK = 1024              # Tamanho do bloco de áudio
 RECORD_SECONDS = 6        # Tempo total da gravação em segundos
 
