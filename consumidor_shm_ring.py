@@ -39,7 +39,6 @@ try:
             ultimo_lido += 1
             meta, audio_np = ler_slot(ultimo_lido)
             
-            # --- SEU PROCESSAMENTO NA JETSON ENTRA AQUI ---
             # audio_np já é um array numpy int16 pronto para TensorRT/PyTorch/NumPy
             print(f"Frame {meta['frame_id']} | TS: {meta['timestamp_sistema_ns']} | Samples: {len(audio_np)}")
             
